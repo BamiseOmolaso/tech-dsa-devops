@@ -11,14 +11,10 @@ This is the standard 20-pattern list that matches that heading, built from what 
 3. Hash Map / Set - Two Sum method 2, dictionary value to index, O(n) time, O(n) memory.
 4. Binary Search - already in 100-days-of-python/regular_practice/binarysearch.py, 18 Nov 2026.
 5. Stack - already in 100-days-of-python/regular_practice/valid_parentheses.py, 18 Nov 2026.
-
-## In progress
-
-6. Arrays and Hashing, continued - Contains Duplicate, in tech-dsa-devops/arrays/contains_duplicate.py, file created 3 Dec 2026, instruction only, no solution yet. Builds directly on the hash map from Two Sum.
+6. Arrays and Hashing, continued - Contains Duplicate, in tech-dsa-devops/arrays/contains_duplicate.py, 3 methods done 3 Dec 2026: set O(n), brute force O(n squared), sort O(n log n). All tests pass.
+7. Sliding Window - Best Time to Buy and Sell Stock, in tech-dsa-devops/arrays/best_time_to_buy_and_sell_stock.py, 3 methods done 3 Dec 2026: brute force O(n squared), one pass O(n), two pointers O(n). All 7 tests pass.
 
 ## Already started in 100-days-of-python, to solidify
-
-7. Sliding Window - not yet a named file; next after Contains Duplicate. Example problem: Best Time to Buy and Sell Stock, or Longest Substring Without Repeating Characters.
 8. Sorting - used in Two Sum method 3, Timsort O(n log n). To solidify with sorting_linear_scan.py, already in regular_practice, 18 Nov 2026.
 9. Prefix Sum - related to max_subarray.py, already in regular_practice, 18 Nov 2026.
 10. Recursion - used in OOP and in DSandOOP/analyze_tags. To solidify with a named recursion problem.
